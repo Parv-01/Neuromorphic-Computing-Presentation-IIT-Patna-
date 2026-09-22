@@ -1,4 +1,4 @@
-# Beyond Von Neumann: Neuromorphic Computing and the Future of Intelligent Systems\n\nCreated by PARV AGARWAL
+# Beyond Von Neumann: Neuromorphic Computing and the Future of Intelligent Systems
 
 An interactive research presentation web app exploring neuromorphic computing concepts, based on the paper by Schuman et al. published in [Nature Computational Science (2022)](https://www.nature.com/articles/s43588-021-00184-y).
 
